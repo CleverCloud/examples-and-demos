@@ -715,6 +715,15 @@ kubernetes:
 addons:
   title: Add-ons
 
+  documentdb:
+    title: DocumentDB
+    examples:
+      - name: DocumentDB Sandbox Example
+        url: https://github.com/CleverCloud/documentdb-sandbox-example
+        description: Interactive playground for the DocumentDB option of PostgreSQL add-ons
+        status: active
+        last_update: 2026-12-11
+
   otoroshi:
     title: Otoroshi
     examples:
