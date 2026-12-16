@@ -126,7 +126,7 @@ Each example includes a freshness indicator based on the date of its last commit
 | [FrankenPHP KV JSON Example](https://github.com/CleverCloud/frankenphp-kv-json-example) | PHP app using FrankenPHP runtime and MateriaKV JSON commands | 2026-10-15 | 🟢 |
 | [PHP Composer Example](https://github.com/CleverCloud/php-composer-example) | Run PHP with Composer on Clever Cloud | 2026-03-12 | 🟢 |
 | [Laravel PostgreSQL Example](https://github.com/CleverCloud/laravel-postgresql-example) | Run Laravel with PostgreSQL | 2026-03-12 | 🟢 |
-| [PHP Sessions KV Example](https://github.com/CleverCloud/php-sessions-kv-example) | PHP applications with sessions on Materia KV | 2025-10-15 | 🟢 |
+| [PHP Sessions KV Example](https://github.com/CleverCloud/php-sessions-kv-example) | PHP applications with sessions on Materia KV | 2025-10-15 | 🟡 |
 | [Lumen StatsD Example](https://github.com/CleverCloud/lumen-statsd-example) | Run Lumen with StatsD on Clever Cloud | 2026-03-12 | 🪦 |
 | [HHVM Example](https://github.com/CleverCloud/hhvm-example) | Run HHVM on Clever Cloud | 2026-03-12 | 🪦 |
 | [PHP FrankenPHP Binary Example](https://github.com/CleverCloud/php-franken-binary-example) | Deploy Laravel/Octane as FrankenPHP binary | 2026-03-16 | 🪦 |
@@ -266,6 +266,12 @@ Each example includes a freshness indicator based on the date of its last commit
 
 ## Add-ons
 
+### DocumentDB
+
+| Example | Description | Last Commit | Status |
+|---------|-------------|-------------|--------|
+| [DocumentDB Sandbox Example](https://github.com/CleverCloud/documentdb-sandbox-example) | Interactive playground for the DocumentDB option of PostgreSQL add-ons | 2026-12-11 | 🟢 |
+
 ### Otoroshi
 
 | Example | Description | Last Commit | Status |
@@ -283,7 +289,7 @@ Each example includes a freshness indicator based on the date of its last commit
 | [GitLab Simple CI/CD Example](https://github.com/CleverCloud/Gitlab-simple-CI-CD-example) | Deploy from GitLab with clever-tools | 2026-06-12 | 🟢 |
 | [Elastic APM Configuration Example](https://github.com/CleverCloud/Elastic-APM-configuration-files-example) | Connect apps to Elastic APM on Clever Cloud | 2026-03-16 | 🟢 |
 | [Logstash Example](https://github.com/CleverCloud/logstash-example) | Logstash on Clever Cloud | 2026-03-16 | 🟢 |
-| [Network Groups Example](https://github.com/CleverCloud/network-groups-example) | Network isolation and VPN configurations | 2025-11-05 | 🟢 |
+| [Network Groups Example](https://github.com/CleverCloud/network-groups-example) | Network isolation and VPN configurations | 2025-11-05 | 🟡 |
 
 ### Platform
 
@@ -304,15 +310,15 @@ Each example includes a freshness indicator based on the date of its last commit
 
 | Status | Count | Meaning |
 |--------|-------|---------|
-| 🟢 Fresh | 76 | Updated within the last year |
-| 🟡 Aging | 0 | Updated between 1 and 3 years ago |
+| 🟢 Fresh | 75 | Updated within the last year |
+| 🟡 Aging | 2 | Updated between 1 and 3 years ago |
 | 🔴 Outdated | 0 | Not updated for more than 3 years |
 | 📌 Pinned | 23 | Pinned to a specific version, still useful |
 | 🪦 Deprecated | 29 | Upstream project discontinued |
 | 📦 Archived | 1 | Repository is archived |
-| **Total** | **129** | |
+| **Total** | **130** | |
 
-> **Last generated**: 2026-10-15 — Dates are based on the last commit on the default branch.
+> **Last generated**: 2026-12-16 — Dates are based on the last commit on the default branch.
 
 ---
 
